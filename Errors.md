@@ -1,4 +1,4 @@
-# Error list and they'r explanation
+# Error list and their explanation
 **000-000-000**:
 * Type: _Unkown_
 * Main source: _Main Loop_
