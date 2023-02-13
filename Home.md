@@ -1,2 +1,2 @@
 # SaphireOS : Wiki
-## This wiki is mainly for advance users
+## This wiki is mainly for advanced users
