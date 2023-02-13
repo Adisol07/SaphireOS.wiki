@@ -1,0 +1,3 @@
+# How to use SaphireOS?
+## It is easy, just download the latest .iso from Releases and apply it to virtualization software you want. Then just start and it works!
+## When you want to use it on real hardware(don't recommend) then you need to use some software like Rufus and USB stick. Then you just setup rufus with the latest .iso to your USB stick. Then plug the USB stick to your computer and it should boot up.
